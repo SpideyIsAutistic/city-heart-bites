@@ -238,10 +238,12 @@ const D=[
  {id:'sandwich',en:['Grilled','Sandwiches'],ar:'ساندويتشات',img:'sandwich',stk:'TOASTED',sr:1,items:[['Chicken Sandwich','ساندويتش دجاج',12],['Veg Sandwich','ساندويتش خضار',10]]},
  {id:'pakoda',en:['Crunchy',"Pakoda's"],ar:'الباكورا',img:'pakoda',items:[['Mixed Veg Pakoda','باكورا خضار مشكل',8],['Chicken Pakoda','باكورا دجاج',14],['Bread Pakoda','باكورا خبز',4]]},
  {id:'chicken',en:['Chicken','Specials'],ar:'أطباق الدجاج المميزة',img:'chicken-curries',stk:"CHEF'S<br>SPECIAL",alt:1,items:[['Chilli Chicken','دجاج تشيلي',20],['Chicken Handi','دجاج هندي',24],['Chicken Kadai','دجاج كاداي',22],['Butter Chicken','دجاج بالزبدة',24],['Mughlai Chicken','دجاج مغلائي',24]]},
- {id:'paratha',en:['Hot',"Paratha's"],ar:'الباراثا',img:'paratha',items:[['Aloo Paratha','باراثا بطاطس',6],['Keema Paratha','باراثا كيمة',12],['Lachha Paratha','باراثا لاتشا',5],['Plain Paratha','باراثا سادة',3]]},
+ {id:'paratha',en:['Hot',"Paratha's"],ar:'الباراثا',img:'paratha',items:[['Aloo Paratha','باراثا بطاطس',6],['Keema Paratha','باراثا كيمة',12],['Lachha Paratha','باراثا لاتشا',5],['Plain Paratha','باراثا سادة',3],['Cheese Chicken Paratha','باراثا دجاج بالجبن',7]]},
  {id:'biryani',en:['Chicken','Biryani'],ar:'برياني دجاج',img:'biryani',stk:'NEW!',sr:1,alt:1,items:[['Chicken Biryani','برياني دجاج',10]]},
  {id:'crispy',en:['Crispy','Chicken'],ar:'دجاج كرسبي',img:'crispy-chicken',stk:'NEW!',sr:1,items:[['Crispy Chicken + Fries (3 pcs)','دجاج كرسبي مع بطاطس (٣ قطع)',15]]},
  {id:'chole',en:['Chole','Bhature'],ar:'تشولي بهاتورا',img:'chole-bhature',stk:'NEW!',sr:1,alt:1,items:[['Chole Bhature','تشولي بهاتورا',10]]},
+ {id:'rolls',en:['Rolls &amp;','Shawarma'],ar:'رولات وشاورما',img:'rolls',stk:'HOT<br>ROLLS',sr:1,alt:1,items:[['Omelette Paratha Roll','رول باراثا أومليت',5],['Chicken Paratha Roll','رول باراثا دجاج',8],['Cheese Paratha Roll','رول باراثا جبن',7],['Veg Paratha Roll','رول باراثا خضار',7],['Pakistani Shawarma','شاورما باكستانية',8]]},
+ {id:'friedrice',en:['Fried','Rice'],ar:'أرز مقلي',img:'fried-rice',stk:'WOK<br>TOSSED',items:[['Chicken Fried Rice','أرز مقلي بالدجاج',10],['Veg Fried Rice','أرز مقلي بالخضار',8]]},
  {id:'juices',en:['Fresh','Juices'],ar:'العصائر الطازجة',juice:1,items:[['Avocado Juice','عصير أفوكادو',10,'juice-avocado'],['Mango Juice','عصير مانجو',10,'juice-mango'],['Pomegranate Juice','عصير رمان',10,'juice-pomegranate'],['Orange Juice','عصير برتقال',10,'juice-orange']]}
 ];
 const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
@@ -266,7 +268,7 @@ function render(){
  $('#empty').style.display=shown?'none':'block';
  reveal(true);
 }
-const short={burgers:'Burgers',combos:'Combos',samosa:'Samosa',pav:'Pav',pakoda:"Pakoda's",chicken:'Chicken Specials',paratha:"Paratha's",biryani:'Biryani',crispy:'Crispy Chicken',chole:'Chole Bhature',sandwich:'Sandwiches',juices:'Juices'};
+const short={burgers:'Burgers',combos:'Combos',samosa:'Samosa',pav:'Pav',pakoda:"Pakoda's",chicken:'Chicken Specials',paratha:"Paratha's",biryani:'Biryani',crispy:'Crispy Chicken',chole:'Chole Bhature',rolls:'Rolls & Shawarma',friedrice:'Fried Rice',sandwich:'Sandwiches',juices:'Juices'};
 $('#chips').innerHTML=D.map(s=>`<button class="chip" data-go="${s.id}">${short[s.id]}</button>`).join('');
 let first=true;
 function reveal(init){
