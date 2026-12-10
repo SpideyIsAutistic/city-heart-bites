@@ -244,6 +244,7 @@ const D=[
  {id:'chole',en:['Chole','Bhature'],ar:'تشولي بهاتورا',img:'chole-bhature',stk:'NEW!',sr:1,alt:1,items:[['Chole Bhature','تشولي بهاتورا',10]]},
  {id:'rolls',en:['Rolls &amp;','Shawarma'],ar:'رولات وشاورما',img:'rolls',stk:'HOT<br>ROLLS',sr:1,alt:1,items:[['Omelette Paratha Roll','رول باراثا أومليت',4],['Chicken Paratha Roll','رول باراثا دجاج',7],['Crispy Chicken Paratha Roll','رول باراثا دجاج كرسبي',7],['Cheese Paratha Roll','رول باراثا جبن',7],['Veg Paratha Roll','رول باراثا خضار',7],['Pakistani Shawarma','شاورما باكستانية',8]]},
  {id:'friedrice',en:['Fried','Rice'],ar:'أرز مقلي',img:'fried-rice',stk:'WOK<br>TOSSED',items:[['Chicken Fried Rice','أرز مقلي بالدجاج',10],['Veg Fried Rice','أرز مقلي بالخضار',8]]},
+ {id:'thali',en:['Thali','Meals'],ar:'وجبات الثالي',img:'thali-chicken',stk:'FULL<br>MEAL',sr:1,alt:1,items:[['Veg Thali — Vegetable + Dal + Rice + 2 Paratha + Salad','ثالي نباتي — خضار + دال + أرز + ٢ باراثا + سلطة',10],['Chicken Thali — Chicken + Dal + Rice + 2 Paratha + Salad','ثالي دجاج — دجاج + دال + أرز + ٢ باراثا + سلطة',15]]},
  {id:'juices',en:['Fresh','Juices'],ar:'العصائر الطازجة',juice:1,items:[['Avocado Juice','عصير أفوكادو',10,'juice-avocado'],['Mango Juice','عصير مانجو',10,'juice-mango'],['Pomegranate Juice','عصير رمان',10,'juice-pomegranate'],['Orange Juice','عصير برتقال',10,'juice-orange']]}
 ];
 const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
@@ -268,7 +269,7 @@ function render(){
  $('#empty').style.display=shown?'none':'block';
  reveal(true);
 }
-const short={burgers:'Burgers',combos:'Combos',samosa:'Samosa',pav:'Pav',pakoda:"Pakoda's",chicken:'Chicken Specials',paratha:"Paratha's",biryani:'Biryani',crispy:'Crispy Chicken',chole:'Chole Bhature',rolls:'Rolls & Shawarma',friedrice:'Fried Rice',sandwich:'Sandwiches',juices:'Juices'};
+const short={burgers:'Burgers',combos:'Combos',samosa:'Samosa',pav:'Pav',pakoda:"Pakoda's",chicken:'Chicken Specials',paratha:"Paratha's",biryani:'Biryani',crispy:'Crispy Chicken',chole:'Chole Bhature',rolls:'Rolls & Shawarma',friedrice:'Fried Rice',thali:'Thalis',sandwich:'Sandwiches',juices:'Juices'};
 $('#chips').innerHTML=D.map(s=>`<button class="chip" data-go="${s.id}">${short[s.id]}</button>`).join('');
 let first=true;
 function reveal(init){
